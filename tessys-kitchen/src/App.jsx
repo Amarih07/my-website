@@ -44,7 +44,7 @@ function App() {
         <p style={{ letterSpacing: '3px', fontSize: '13px', fontWeight: 'bold', textTransform: 'uppercase', color: '#FF7A45', margin: '0 0 15px 0' }}>
           Welcome to
         </p>
-        <h1 style={{
+        <h1 className="balloon" style={{
           fontSize: '60px',
           margin: '0 0 15px 0',
           color: '#D94F30',
@@ -67,12 +67,12 @@ function App() {
             📞 Order Now
           </a>
         </div>
-        <p style={{ marginTop: '30px', fontSize: '14px', color: '#FF7A45', fontWeight: 'bold' }}>⭐⭐⭐⭐⭐ Loved by families in Lagos</p>
+        <p style={{ marginTop: '30px', fontSize: '14px', color: '#FF7A45', fontWeight: 'bold' }}>⭐⭐⭐⭐⭐ Loved by families in Benin City</p>
       </div>
 
       {/* Menu Section */}
       <div id="menu" className="reveal" style={{ padding: '40px', background: '#FFF8F0' }}>
-        <h2 style={{ textAlign: 'center', color: '#D94F30', fontSize: '32px' }}>Our Menu 🍽️</h2>
+        <h2 className="balloon" style={{ textAlign: 'center', color: '#D94F30', fontSize: '32px' }}>Our Menu 🍽️</h2>
         <div style={{ display: 'flex', justifyContent: 'center', gap: '20px', flexWrap: 'wrap', marginTop: '20px' }}>
 
           <div style={{ background: 'white', borderRadius: '20px', overflow: 'hidden', width: '280px', boxShadow: '0 10px 20px rgba(0,0,0,0.1)' }}>
@@ -81,7 +81,9 @@ function App() {
               <h3 style={{ margin: '0 0 5px 0' }}>Grilled Chicken Salad</h3>
               <p style={{ color: '#666', fontSize: '14px' }}>Fresh lettuce, grilled chicken, roasted veggies & chickpeas</p>
               <p style={{ color: '#D94F30', fontWeight: 'bold', fontSize: '18px' }}>₦4,500</p>
-              <button style={{ background: '#D94F30', color: 'white', border: 'none', padding: '10px 20px', borderRadius: '20px', width: '100%' }}>Order Now</button>
+              <a href="https://wa.me/2348012345678?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
+                Order Now
+              </a>
             </div>
           </div>
 
@@ -89,10 +91,11 @@ function App() {
             <img src="/food2.png" alt="Fresh Fruit Juice" style={{ width: '100%', height: '200px', objectFit: 'cover' }} />
             <div style={{ padding: '15px' }}>
               <h3 style={{ margin: '0 0 5px 0' }}>Fresh Fruit Juice</h3>
-              <p style={{ color: '#666', fontSize: '14px' }}>Pineapple, orange, carrot & berry juice — 100% fresh, no sugar added</p>
+              <p style={{ color: '#666', fontSize: '14px' }}>Pineapple, orange, carrot & berry juice 🍹 — 100% fresh, no sugar added</p>
               <p style={{ color: '#D94F30', fontWeight: 'bold', fontSize: '18px' }}>₦2,500</p>
-              <button style={{ background: '#D94F30', color: 'white', border: 'none', padding: '10px 20px', borderRadius: '20px', width: '100%' }}>Order Now</button>
-            </div>
+              <a href="https://wa.me/2348012345678?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
+                Order Now
+              </a>            </div>
           </div>
 
           <div style={{ background: 'white', borderRadius: '20px', overflow: 'hidden', width: '280px', boxShadow: '0 10px 20px rgba(0,0,0,0.1)' }}>
@@ -101,7 +104,9 @@ function App() {
               <h3 style={{ margin: '0 0 5px 0' }}>Toasted Sandwich</h3>
               <p style={{ color: '#666', fontSize: '14px' }}>Crispy golden toasted bread with tasty filling inside</p>
               <p style={{ color: '#D94F30', fontWeight: 'bold', fontSize: '18px' }}>₦3,000</p>
-              <button style={{ background: '#D94F30', color: 'white', border: 'none', padding: '10px 20px', borderRadius: '20px', width: '100%' }}>Order Now</button>
+              <a href="https://wa.me/2348012345678?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
+                Order Now
+              </a>
             </div>
           </div>
 
@@ -109,9 +114,11 @@ function App() {
             <img src="/food4.png" alt="Fresh Fruit Cake" style={{ width: '100%', height: '200px', objectFit: 'cover' }} />
             <div style={{ padding: '15px' }}>
               <h3 style={{ margin: '0 0 5px 0' }}>Fresh Fruit Cake</h3>
-              <p style={{ color: '#666', fontSize: '14px' }}>Soft cake topped with kiwi, mango, cherries & almond flakes</p>
+              <p style={{ color: '#666', fontSize: '14px' }}>Soft cake 🎂 topped with kiwi, mango, cherries & almond flakes</p>
               <p style={{ color: '#D94F30', fontWeight: 'bold', fontSize: '18px' }}>₦8,000</p>
-              <button style={{ background: '#D94F30', color: 'white', border: 'none', padding: '10px 20px', borderRadius: '20px', width: '100%' }}>Order Now</button>
+              <a href="https://wa.me/2348012345678?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
+                Order Now
+              </a>
             </div>
           </div>
 
@@ -121,7 +128,9 @@ function App() {
               <h3 style={{ margin: '0 0 5px 0' }}>Crispy Chicken Burger</h3>
               <p style={{ color: '#666', fontSize: '14px' }}>Crunchy fried chicken, fresh salad, pickles & secret sauce + fries</p>
               <p style={{ color: '#D94F30', fontWeight: 'bold', fontSize: '18px' }}>₦5,500</p>
-              <button style={{ background: '#D94F30', color: 'white', border: 'none', padding: '10px 20px', borderRadius: '20px', width: '100%' }}>Order Now</button>
+              <a href="https://wa.me/2348012345678?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
+                Order Now
+              </a>
             </div>
           </div>
 
@@ -131,7 +140,9 @@ function App() {
               <h3 style={{ margin: '0 0 5px 0' }}>Nigerian Delight Platter</h3>
               <p style={{ color: '#666', fontSize: '14px' }}>Jollof Rice, Egusi Soup, Pounded Yam, Fried Rice, Dodo, Moi Moi, Pepper Soup & more!</p>
               <p style={{ color: '#D94F30', fontWeight: 'bold', fontSize: '18px' }}>From ₦3,500</p>
-              <button style={{ background: '#D94F30', color: 'white', border: 'none', padding: '10px 20px', borderRadius: '20px', width: '100%' }}>Order Now</button>
+              <a href="https://wa.me/2348012345678?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
+                Order Now
+              </a>
             </div>
           </div>
 
@@ -141,7 +152,9 @@ function App() {
               <h3 style={{ margin: '0 0 5px 0' }}>Veggie Sandwich</h3>
               <p style={{ color: '#666', fontSize: '14px' }}>Whole wheat bread, fresh lettuce, tomato, beetroot & peppers</p>
               <p style={{ color: '#D94F30', fontWeight: 'bold', fontSize: '18px' }}>₦3,500</p>
-              <button style={{ background: '#D94F30', color: 'white', border: 'none', padding: '10px 20px', borderRadius: '20px', width: '100%' }}>Order Now</button>
+              <a href="https://wa.me/2348012345678?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
+                Order Now
+              </a>
             </div>
           </div>
 
@@ -151,7 +164,9 @@ function App() {
               <h3 style={{ margin: '0 0 5px 0' }}>Nigerian Party Pack</h3>
               <p style={{ color: '#666', fontSize: '14px' }}>Egusi Soup, Fried Chicken, Dodo, Spring Rolls, Salads & more party packs</p>
               <p style={{ color: '#D94F30', fontWeight: 'bold', fontSize: '18px' }}>From ₦15,000</p>
-              <button style={{ background: '#D94F30', color: 'white', border: 'none', padding: '10px 20px', borderRadius: '20px', width: '100%' }}>Order Now</button>
+              <a href="https://wa.me/2348012345678?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
+                Order Now
+              </a>
             </div>
           </div>
 
@@ -161,7 +176,9 @@ function App() {
               <h3 style={{ margin: '0 0 5px 0' }}>Rice & Stew + Dodo</h3>
               <p style={{ color: '#666', fontSize: '14px' }}>White rice, rich tomato stew, sweet fried plantain</p>
               <p style={{ color: '#D94F30', fontWeight: 'bold', fontSize: '18px' }}>₦4,000</p>
-              <button style={{ background: '#D94F30', color: 'white', border: 'none', padding: '10px 20px', borderRadius: '20px', width: '100%' }}>Order Now</button>
+              <a href="https://wa.me/2348012345678?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
+                Order Now
+              </a>
             </div>
           </div>
 
@@ -171,7 +188,9 @@ function App() {
               <h3 style={{ margin: '0 0 5px 0' }}>Family Table Pack</h3>
               <p style={{ color: '#666', fontSize: '14px' }}>Jollof Rice, Grilled Fish, Pounded Yam, Pepper Soup, Fruits & drinks</p>
               <p style={{ color: '#D94F30', fontWeight: 'bold', fontSize: '18px' }}>From ₦25,000</p>
-              <button style={{ background: '#D94F30', color: 'white', border: 'none', padding: '10px 20px', borderRadius: '20px', width: '100%' }}>Order Now</button>
+              <a href="https://wa.me/2348012345678?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
+                Order Now
+              </a>
             </div>
           </div>
 
@@ -181,7 +200,9 @@ function App() {
               <h3 style={{ margin: '0 0 5px 0' }}>Nigerian Combo Meals</h3>
               <p style={{ color: '#666', fontSize: '14px' }}>Jollof + Dodo, White Rice + Stew, Moi Moi + Dodo, assorted soups & meats</p>
               <p style={{ color: '#D94F30', fontWeight: 'bold', fontSize: '18px' }}>From ₦4,500</p>
-              <button style={{ background: '#D94F30', color: 'white', border: 'none', padding: '10px 20px', borderRadius: '20px', width: '100%' }}>Order Now</button>
+              <a href="https://wa.me/2348012345678?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
+                Order Now
+              </a>
             </div>
           </div>
 
@@ -214,10 +235,12 @@ function App() {
 
       {/* Contact Section */}
       <div id="contact" className="reveal" style={{ padding: '60px 40px', background: '#D94F30', color: 'white', textAlign: 'center' }}>
-        <h2 style={{ fontSize: '32px', marginBottom: '15px' }}>Order Now! 📞</h2>
+        <h2 className="balloon" style={{ fontSize: '32px', marginBottom: '15px' }}>Order Now! 📞</h2>
         <p style={{ fontSize: '18px', marginBottom: '25px' }}>Call or WhatsApp us to place your order</p>
         <p style={{ fontSize: '20px', fontWeight: 'bold' }}>📱 08159304087</p>
         <p style={{ fontSize: '16px' }}>📍 Benin City, Nigeria | 🕐 Open Daily: 8am - 10pm</p>
+        <p>📧 Email: <a href="mailto:nmeso9508@gmail.com">nmeso9508@gmail.com</a></p>
+        <p>📍 Address: 5 IDUSERI STREET OFF ISEKURE ROAD, EHUKU COMMUNITY, GRA, BENIN CITY, EDO STATE</p>
         <a href="https://wa.me/2348159304087" target="_blank" style={{ display: 'inline-block', marginTop: '25px', background: 'white', color: '#D94F30', padding: '14px 35px', borderRadius: '30px', fontWeight: 'bold', textDecoration: 'none', fontSize: '17px' }}>
           💬 Order on WhatsApp
         </a>
@@ -225,7 +248,7 @@ function App() {
 
       {/* Footer */}
       <div style={{ padding: '20px', background: '#222', color: 'white', textAlign: 'center', fontSize: '14px' }}>
-        <p>© 2026 Tessy's Kitchen. Made with ❤️ in Nigeria.</p>
+        <p>© 2026 Tessy's Kitchen. Made with ❤️ in Benin City Nigeria.</p>
       </div>
 
     </div >
