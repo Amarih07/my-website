@@ -81,7 +81,7 @@ function App() {
               <h3 style={{ margin: '0 0 5px 0' }}>Grilled Chicken Salad</h3>
               <p style={{ color: '#666', fontSize: '14px' }}>Fresh lettuce, grilled chicken, roasted veggies & chickpeas</p>
               <p style={{ color: '#D94F30', fontWeight: 'bold', fontSize: '18px' }}>₦4,500</p>
-              <a href="https://wa.me/2348012345678?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
+              <a href="https://wa.me/+2348159304087?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
                 Order Now
               </a>
             </div>
@@ -93,7 +93,7 @@ function App() {
               <h3 style={{ margin: '0 0 5px 0' }}>Fresh Fruit Juice</h3>
               <p style={{ color: '#666', fontSize: '14px' }}>Pineapple, orange, carrot & berry juice 🍹 — 100% fresh, no sugar added</p>
               <p style={{ color: '#D94F30', fontWeight: 'bold', fontSize: '18px' }}>₦2,500</p>
-              <a href="https://wa.me/2348012345678?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
+              <a href="https://wa.me/+2348159304087?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
                 Order Now
               </a>            </div>
           </div>
@@ -104,7 +104,7 @@ function App() {
               <h3 style={{ margin: '0 0 5px 0' }}>Toasted Sandwich</h3>
               <p style={{ color: '#666', fontSize: '14px' }}>Crispy golden toasted bread with tasty filling inside</p>
               <p style={{ color: '#D94F30', fontWeight: 'bold', fontSize: '18px' }}>₦3,000</p>
-              <a href="https://wa.me/2348012345678?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
+              <a href="https://wa.me/+2348159304087?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
                 Order Now
               </a>
             </div>
@@ -116,7 +116,7 @@ function App() {
               <h3 style={{ margin: '0 0 5px 0' }}>Fresh Fruit Cake</h3>
               <p style={{ color: '#666', fontSize: '14px' }}>Soft cake 🎂 topped with kiwi, mango, cherries & almond flakes</p>
               <p style={{ color: '#D94F30', fontWeight: 'bold', fontSize: '18px' }}>₦8,000</p>
-              <a href="https://wa.me/2348012345678?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
+              <a href="https://wa.me/+2348159304087?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
                 Order Now
               </a>
             </div>
@@ -128,7 +128,7 @@ function App() {
               <h3 style={{ margin: '0 0 5px 0' }}>Crispy Chicken Burger</h3>
               <p style={{ color: '#666', fontSize: '14px' }}>Crunchy fried chicken, fresh salad, pickles & secret sauce + fries</p>
               <p style={{ color: '#D94F30', fontWeight: 'bold', fontSize: '18px' }}>₦5,500</p>
-              <a href="https://wa.me/2348012345678?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
+              <a href="https://wa.me/+2348159304087?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
                 Order Now
               </a>
             </div>
@@ -140,7 +140,7 @@ function App() {
               <h3 style={{ margin: '0 0 5px 0' }}>Nigerian Delight Platter</h3>
               <p style={{ color: '#666', fontSize: '14px' }}>Jollof Rice, Egusi Soup, Pounded Yam, Fried Rice, Dodo, Moi Moi, Pepper Soup & more!</p>
               <p style={{ color: '#D94F30', fontWeight: 'bold', fontSize: '18px' }}>From ₦3,500</p>
-              <a href="https://wa.me/2348012345678?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
+              <a href="https://wa.me/+2348159304087?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
                 Order Now
               </a>
             </div>
@@ -152,7 +152,7 @@ function App() {
               <h3 style={{ margin: '0 0 5px 0' }}>Veggie Sandwich</h3>
               <p style={{ color: '#666', fontSize: '14px' }}>Whole wheat bread, fresh lettuce, tomato, beetroot & peppers</p>
               <p style={{ color: '#D94F30', fontWeight: 'bold', fontSize: '18px' }}>₦3,500</p>
-              <a href="https://wa.me/2348012345678?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
+              <a href="https://wa.me/+2348159304087?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
                 Order Now
               </a>
             </div>
@@ -164,7 +164,7 @@ function App() {
               <h3 style={{ margin: '0 0 5px 0' }}>Nigerian Party Pack</h3>
               <p style={{ color: '#666', fontSize: '14px' }}>Egusi Soup, Fried Chicken, Dodo, Spring Rolls, Salads & more party packs</p>
               <p style={{ color: '#D94F30', fontWeight: 'bold', fontSize: '18px' }}>From ₦15,000</p>
-              <a href="https://wa.me/2348012345678?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
+              <a href="https://wa.me/+2348159304087?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
                 Order Now
               </a>
             </div>
@@ -176,7 +176,7 @@ function App() {
               <h3 style={{ margin: '0 0 5px 0' }}>Rice & Stew + Dodo</h3>
               <p style={{ color: '#666', fontSize: '14px' }}>White rice, rich tomato stew, sweet fried plantain</p>
               <p style={{ color: '#D94F30', fontWeight: 'bold', fontSize: '18px' }}>₦4,000</p>
-              <a href="https://wa.me/2348012345678?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
+              <a href="https://wa.me/+2348159304087?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
                 Order Now
               </a>
             </div>
@@ -188,7 +188,7 @@ function App() {
               <h3 style={{ margin: '0 0 5px 0' }}>Family Table Pack</h3>
               <p style={{ color: '#666', fontSize: '14px' }}>Jollof Rice, Grilled Fish, Pounded Yam, Pepper Soup, Fruits & drinks</p>
               <p style={{ color: '#D94F30', fontWeight: 'bold', fontSize: '18px' }}>From ₦25,000</p>
-              <a href="https://wa.me/2348012345678?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
+              <a href="https://wa.me/+2348159304087?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
                 Order Now
               </a>
             </div>
@@ -200,7 +200,7 @@ function App() {
               <h3 style={{ margin: '0 0 5px 0' }}>Nigerian Combo Meals</h3>
               <p style={{ color: '#666', fontSize: '14px' }}>Jollof + Dodo, White Rice + Stew, Moi Moi + Dodo, assorted soups & meats</p>
               <p style={{ color: '#D94F30', fontWeight: 'bold', fontSize: '18px' }}>From ₦4,500</p>
-              <a href="https://wa.me/2348012345678?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
+              <a href="https://wa.me/+2348159304087?text=Hello%20Tessy%27s%20Kitchen!%20I%20want%20to%20order" target="_blank" style={{ background: '#D94F30', color: 'white', padding: '12px', borderRadius: '30px', textDecoration: 'none', fontWeight: 'bold', display: 'block', textAlign: 'center' }}>
                 Order Now
               </a>
             </div>
